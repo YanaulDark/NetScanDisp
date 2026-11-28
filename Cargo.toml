@@ -1,0 +1,10 @@
+[package]
+name = "netscan"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+comfy-table = "7.1"
+colored = "2.1"
+regex = "1.11"
+dns-lookup = "2.0"
